@@ -1,8 +1,8 @@
-ORBIT 1.0 🚀
+# ORBIT 1.0 🚀
 
-Organização e Produtividade
+## Organização e Produtividade
 
-Organize. Planeje. Evolua.
+**Organize. Planeje. Evolua.**
 
 O ORBIT é uma aplicação web de organização e produtividade pessoal, desenvolvida para centralizar tarefas, projetos, hábitos, metas e compromissos em um único ambiente.
 
@@ -10,15 +10,15 @@ Com uma interface moderna, identidade visual Dark e navegação simples, o ORBIT
 
 ---
 
-📸 Sobre o projeto
+## 📸 Sobre o projeto
 
 O ORBIT 1.0 é a primeira versão funcional da aplicação, desenvolvida com foco em simplicidade, praticidade e facilidade de utilização.
 
 A plataforma possui uma interface intuitiva, adaptável a dispositivos móveis e computadores, permitindo organizar diferentes áreas da vida pessoal em um único workspace.
 
-✨ Funcionalidades
+## ✨ Funcionalidades
 
-📊 Dashboard
+### 📊 Dashboard
 
 - Visão geral das atividades.
 - Indicadores de tarefas totais e concluídas.
@@ -27,7 +27,7 @@ A plataforma possui uma interface intuitiva, adaptável a dispositivos móveis e
 - Histórico de atividades recentes.
 - Acesso rápido aos módulos.
 
-✓ Tarefas
+### ✓ Tarefas
 
 - Cadastro de tarefas.
 - Edição e exclusão.
@@ -37,27 +37,27 @@ A plataforma possui uma interface intuitiva, adaptável a dispositivos móveis e
 - Filtros para tarefas pendentes, concluídas e todas.
 - Definição de datas para as atividades.
 
-📁 Projetos
+### 📁 Projetos
 
 - Cadastro de projetos.
 - Edição e exclusão.
 - Acompanhamento do progresso em percentual.
 - Indicadores visuais de progresso.
 
-🔄 Hábitos
+### 🔄 Hábitos
 
 - Cadastro de hábitos diários.
 - Marcação de hábitos realizados.
 - Possibilidade de desmarcar hábitos.
 - Acompanhamento dos hábitos cadastrados.
 
-🎯 Metas
+### 🎯 Metas
 
 - Cadastro de metas pessoais.
 - Edição e exclusão.
 - Acompanhamento do progresso em percentual.
 
-📅 Calendário
+### 📅 Calendário
 
 - Visualização mensal.
 - Navegação entre meses.
@@ -68,21 +68,21 @@ A plataforma possui uma interface intuitiva, adaptável a dispositivos móveis e
 
 ---
 
-🛠️ Tecnologias utilizadas
+## 🛠️ Tecnologias utilizadas
 
 O projeto foi desenvolvido utilizando tecnologias fundamentais da web:
 
-- HTML5: estrutura da aplicação.
-- CSS3: identidade visual, layout e responsividade.
-- JavaScript puro (ES6): funcionalidades, navegação e gerenciamento dos dados.
+- **HTML5:** estrutura da aplicação.
+- **CSS3:** identidade visual, layout e responsividade.
+- **JavaScript puro (ES6):** funcionalidades, navegação e gerenciamento dos dados.
 
 Não utiliza frameworks ou bibliotecas externas.
 
-🎨 Identidade visual
+## 🎨 Identidade visual
 
 O ORBIT utiliza uma identidade visual Dark, desenvolvida para proporcionar uma experiência moderna e organizada.
 
-Principais características:
+### Principais características
 
 - Interface escura.
 - Sidebar de navegação lateral.
@@ -91,31 +91,33 @@ Principais características:
 - Layout responsivo.
 - Idioma português brasileiro.
 
-🚀 Como executar o projeto
+---
+
+## 🚀 Como executar o projeto
 
 Não é necessário instalar dependências ou configurar um servidor backend.
 
 1. Faça o download ou clone este repositório.
 2. Abra a pasta do projeto.
-3. Localize o arquivo "index.html".
+3. Localize o arquivo `index.html`.
 4. Abra o arquivo em um navegador moderno.
 
-Executar pelo GitHub Pages
+### Publicação pelo GitHub Pages
 
 O projeto pode ser publicado gratuitamente utilizando o GitHub Pages.
 
 1. Crie um repositório no GitHub.
-2. Envie o arquivo "index.html" para o repositório.
-3. Acesse as configurações do repositório em Settings.
-4. Entre na seção Pages.
-5. Selecione a branch principal e a pasta raiz ("/root").
+2. Envie os arquivos do projeto para o repositório.
+3. Acesse as configurações do repositório em **Settings**.
+4. Entre na seção **Pages**.
+5. Selecione a branch principal e a pasta raiz (`/root`).
 6. Salve as configurações.
 
 Após a publicação, o GitHub disponibilizará um endereço público para acessar a aplicação.
 
 ---
 
-💾 Armazenamento de dados
+## 💾 Armazenamento de dados
 
 Nesta primeira versão, os dados são mantidos em memória durante a utilização da aplicação.
 
@@ -129,13 +131,15 @@ Isso significa que:
 
 Essa abordagem mantém a primeira versão simples e independente de serviços externos.
 
-📱 Compatibilidade
+## 📱 Compatibilidade
 
 O ORBIT foi desenvolvido para funcionar em navegadores modernos, tanto em computadores quanto em dispositivos móveis.
 
 A interface possui adaptação para diferentes tamanhos de tela.
 
-🔮 Próximas possibilidades
+---
+
+## 🔮 Próximas possibilidades
 
 O desenvolvimento futuro poderá considerar:
 
@@ -150,17 +154,16 @@ Essas possibilidades não fazem parte da versão 1.0 atual.
 
 ---
 
-📌 Status do projeto
+## 📌 Status do projeto
 
-ORBIT 1.0 — Concluído
+**ORBIT 1.0 — Concluído**
 
 Primeira versão funcional desenvolvida com HTML5, CSS3 e JavaScript puro.
 
-👨‍💻 Desenvolvimento
+## 👨‍💻 Desenvolvimento
 
 Projeto independente desenvolvido com foco em organização e produtividade pessoal.
 
-ORBIT — Workspace pessoal
+**ORBIT — Workspace pessoal**
 
-Organize. Planeje. Evolua.
-
+*Organize. Planeje. Evolua.*
