@@ -2,21 +2,21 @@
 :root {
   color-scheme: dark;
 
-  --bg: #0b0d12;
-  --panel: #11141c;
-  --panel2: #171b25;
-  --card: #131722;
-  --hover: #1c2230;
-  --border: #303747;
+  --bg: #0b1014;
+  --panel: #111a20;
+  --panel2: #1d2b34;
+  --card: #17232b;
+  --hover: #1d2b34;
+  --border: #2a3942;
 
-  --primary: #c4a7ff;
-  --primary-strong: #7041c7;
-  --primary-hover: #6033b3;
-  --primary-soft: rgba(139, 92, 246, .14);
-  --primary-contrast: #ffffff;
+  --primary: #65d6c4;
+  --primary-strong: #32b8a5;
+  --primary-hover: #65d6c4;
+  --primary-soft: rgba(101, 214, 196, .12);
+  --primary-contrast: #071411;
 
-  --text: #f1f3f9;
-  --muted: #aeb6c7;
+  --text: #f1f5f7;
+  --muted: #9aaab3;
 
   --green: #22c55e;
   --red: #ef4444;
@@ -28,27 +28,27 @@
 :root[data-theme="light"] {
   color-scheme: light;
 
-  --bg: #f4f5f9;
+  --bg: #f5f7f8;
   --panel: #ffffff;
-  --panel2: #eceef5;
+  --panel2: #e7efef;
   --card: #ffffff;
-  --hover: #e5e7f0;
-  --border: #d8dce7;
+  --hover: #e7efef;
+  --border: #d5dfe2;
 
-  --primary: #6336b5;
-  --primary-strong: #6336b5;
-  --primary-hover: #512a9b;
-  --primary-soft: rgba(99, 54, 181, .09);
+  --primary: #087f70;
+  --primary-strong: #087f70;
+  --primary-hover: #066b5e;
+  --primary-soft: rgba(8, 127, 112, .09);
   --primary-contrast: #ffffff;
 
-  --text: #171b25;
-  --muted: #555d6e;
+  --text: #182329;
+  --muted: #52646d;
 
   --green: #16803c;
   --red: #dc2626;
   --yellow: #a16207;
 
-  --overlay: rgba(15, 18, 30, .55);
+  --overlay: rgba(15, 24, 28, .55);
 }
 
 * {
@@ -113,7 +113,7 @@ select:focus-visible {
   display: grid;
   place-items: center;
   background: var(--primary-strong);
-  color: #ffffff;
+  color: var(--primary-contrast);
   border-radius: 12px;
   font-size: 22px;
   font-weight: bold;
@@ -309,6 +309,7 @@ h1 {
   border-radius: 8px;
   padding: 11px 16px;
   font-weight: bold;
+  transition: background-color .2s ease;
 }
 
 .btn:hover {
@@ -382,6 +383,7 @@ h1 {
   padding: 7px 9px;
   border-radius: 6px;
   font-size: 12px;
+  transition: border-color .2s ease, background-color .2s ease;
 }
 
 .item-actions button:hover {
@@ -552,7 +554,7 @@ h1 {
 
 .calendar-day.selected {
   background: var(--primary-strong);
-  color: #ffffff;
+  color: var(--primary-contrast);
 }
 
 .day-dot {
