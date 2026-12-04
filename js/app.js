@@ -86,7 +86,7 @@ function setTheme(theme) {
 
   themeColor.setAttribute(
     "content",
-    isLight ? "#f4f5f9" : "#0b0d12"
+    isLight ? "#f5f7f8" : "#0b1014"
   );
 }
 
